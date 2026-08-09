@@ -53,6 +53,6 @@ def encode_hex(hex_str):
     print("="*50)
 
 if __name__ == "__main__":
-    # This prompts for input AFTER you start the program :=)
+   
     user_input = input("Enter a hex number (e.g., 48656c6c6f or 1A3F): ")
     encode_hex(user_input)
