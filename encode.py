@@ -5,7 +5,7 @@ def encode_hex(hex_str):
     hex_str = hex_str.strip().replace("0x", "").replace(" ", "")
     
     try:
-        # Convert hex to an integer :))
+        # Convert hex to an integer :)
         val = int(hex_str, 16)
     except ValueError:
         print("\n❌ Invalid hex number. Please make sure it only contains 0-9 and A-F.")
